@@ -24,7 +24,7 @@ node = "26.10.0"
 
 "aqua:jqlang/jq" = "1.8.2"
 "aqua:mikefarah/yq" = "4.54.1"
-"aqua:BurntSushi/ripgrep" = "15.2.0"
+"aqua:BurntSushi/ripgrep" = "16.0.0"
 "aqua:aquasecurity/trivy" = "0.75.0"
 "aqua:google/yamlfmt" = "0.21.0"
 "aqua:gitleaks/gitleaks" = "8.30.1"
